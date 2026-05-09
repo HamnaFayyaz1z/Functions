@@ -1,0 +1,313 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 12,
+   "id": "7d7c1a3d-136c-4849-beb2-35111d0f8a6d",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "from datetime import datetime\n",
+    "def greet_with_time(name):\n",
+    "    now = datetime.now().strftime(\"%H:%M:%S\")\n",
+    "    print(f\"Hello, {name}! The current time is {now}\")\n",
+    "   "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "id": "020c3fae-6d53-4bb0-9a3d-0131fe34e1ef",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Hello, Ali! The current time is 05:11:45\n"
+     ]
+    }
+   ],
+   "source": [
+    "greet_with_time(\"Ali\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 8,
+   "id": "f8392c86-7103-43e4-a69c-86ee98261794",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "#question 2"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 5,
+   "id": "b8c86037-91ef-456f-b603-f832868c9ced",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "def average(a, b, c):\n",
+    "    return (a + b + c)/3"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "93320f2f-6e67-4afe-96af-20e622179d78",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "30.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "result= average(15,30,45)\n",
+    "print(result)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 9,
+   "id": "9ec54eb1-08ea-4e9f-a993-e8b191d4eb7b",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "#question 3"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 10,
+   "id": "aac55a59-89c1-47f3-8a19-a26e9899985c",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "def calculate_discount(price, discount_percentage=10):\n",
+    "    discount_amount = price * (discount_percentage / 100)\n",
+    "    return price - discount_amount\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 11,
+   "id": "57b430db-9300-43ce-bc82-537d15f9804e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "180.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(calculate_discount(200))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 14,
+   "id": "9a1cba73-5140-44d2-8ac3-d81229caebf6",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "#question 4"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 16,
+   "id": "a93957da-8945-46f8-a2c0-d0d1814bb144",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "def info(name, age,city):\n",
+    "    print(f\"Name:{name}\")\n",
+    "    print(f\"Age:{age}\")\n",
+    "    print(f\"City:{city}\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 17,
+   "id": "5f4f274d-6719-4e1a-aadb-6d018f56cf9a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Name:Sarah\n",
+      "Age:17\n",
+      "City:Lahore\n"
+     ]
+    }
+   ],
+   "source": [
+    "info(name ='Sarah', age = 17, city = \"Lahore\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 18,
+   "id": "5707bbb1-a934-4dd5-a210-215ad2eec3da",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "#question 5"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 19,
+   "id": "ce2e7d21-4d68-4761-9331-7263bd8821f9",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "def find_max (*args):\n",
+    "    if not args:\n",
+    "        return None\n",
+    "    return max(args)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 20,
+   "id": "0009afe1-e0bb-4921-9aa8-6c1646cd4f56",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "154\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(find_max(100,65,28,154))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 23,
+   "id": "11312d50-10ef-4cd5-8ceb-e6aa0944f522",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "#question 6"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 21,
+   "id": "e9e335a7-2010-4a90-a015-cfa4cd09405c",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "def factorial (n):\n",
+    "    if n<= 1:\n",
+    "        return 1\n",
+    "    else:\n",
+    "        return n*factorial(n -1)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 22,
+   "id": "a9c460fa-51b5-4139-a22d-8c81e0eac916",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "5040\n"
+     ]
+    }
+   ],
+   "source": [
+    "print (factorial (7))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 24,
+   "id": "547387cd-8804-46fb-b1fb-53f58701df3b",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "#question 7"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 26,
+   "id": "2a76e665-69d5-4ec6-a2fe-09b6d88a78d2",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "def apply_function (func, numbers):\n",
+    "    return [func(n) for n in numbers]"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 27,
+   "id": "56626f49-b05d-48d5-a86b-4b19cef2d077",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "#question 9"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 28,
+   "id": "fdd0cb35-d1d5-465f-8d3b-330429dfc34f",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "def apply_operation (func, numbers):\n",
+    "    return (func(n) for n in numbers)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "486e3c61-3d50-4c28-903e-0b075af77c10",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "anaconda-2025.12-py312",
+   "language": "python",
+   "name": "conda-env-anaconda-2025.12-py312-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.12.12"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
